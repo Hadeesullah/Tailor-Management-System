@@ -1,0 +1,12 @@
+# Environment overrides
+.env
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs
+*.log
